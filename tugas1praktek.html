@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KUHP Baru & Privasi Data Anda: Analisis Kewenangan Polisi | Hukum Digital</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css">
+    
+    <style>
+        /* Gaya Kustom */
+        :root {
+            --primary-color: #0c2d48; /* Biru Tua */
+            --secondary-color: #145DA0; /* Biru Sedang */
+            --accent-color: #2E8BC0; /* Biru Muda */
+            --light-bg: #f4f7f6;
+            --dark-text: #333;
+        }
+
+        body {
+            font-family: 'Roboto', 'Segoe UI', sans-serif;
+            background-color: var(--light-bg);
+            color: var(--dark-text);
+        }
+
+        .navbar {
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .navbar-brand {
+            font-weight: 700;
+            color: var(--primary-color) !important;
+        }
+
+        .nav-link {
+            font-weight: 500;
+        }
+
+        .hero-section {
+            background: linear-gradient(rgba(12, 45, 72, 0.85), rgba(12, 45, 72, 0.9)), url('https://images.unsplash.com/photo-1563013544-824ae1b704d3?q=80&w=2070&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+        }
+
+        .hero-section h1 {
+            font-weight: 700;
+        }
+
+        .section-title {
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 2rem;
+            border-left: 5px solid var(--accent-color);
+            padding-left: 15px;
+        }
+
+        .pasal-card {
+            border-left: 5px solid var(--secondary-color);
+            background-color: #fff;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+
+        .pro-con-card {
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            border: none;
+            color: white;
+            transition: transform 0.3s ease;
+        }
+
+        .pro-con-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .pro-card {
+            background-color: #198754; /* Hijau untuk Pro */
+        }
+
+        .kontra-card {
+            background-color: #dc3545; /* Merah untuk Kontra */
+        }
+        
+        .pro-con-card h5 {
+            font-weight: 700;
+        }
+
+        .procedure-step {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 1.5rem;
+        }
+
+        .procedure-step .step-icon {
+            background-color: var(--accent-color);
+            color: white;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-right: 15px;
+            flex-shrink: 0;
+        }
+
+        .footer {
+            background-color: var(--primary-color);
+            color: #d1e7f0;
+            padding-top: 40px;
+            padding-bottom: 20px;
+        }
+
+        .footer a {
+            color: #d1e7f0;
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            color: white;
+        }
+
+        .blockquote-custom {
+            border-left: 4px solid var(--accent-color);
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 0 5px 5px 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="bi bi-shield-lock"></i> Hukum Digital
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Beranda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#analisis-pasal">Analisis Pasal</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#pro-kontra">Pro & Kontra</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#prosedur">Prosedur</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <header class="hero-section">
+          <img src="praktek1.jpg" alt="">  
+        <div class="container">
+            <h1 class="display-4">KUHP Baru: Perlindungan atau Ancaman Privasi Data Anda?</h1>
+            <p class="lead">Pengesahan KUHP baru memberikan kewenangan baru bagi penegak hukum untuk mengakses data pribadi. Kami bedah selengkapnya.</p>
+            
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container my-5">
+        <div class="row">
+            <!-- Konten Utama -->
+            <div class="col-lg-8">
+                <p class="text-muted"> 21 November 2025</p>
+                
+                <section id="analisis-pasal">
+                    <h2 class="section-title"></h2>
+                    <p class="fst-italic">“Ini tidak benar sama sekali. Ini hoaks. Hoaks, benar-benar hoaks,” kata Habiburokhman, Ketua Komisi III DPR RI, 18 November 2025. </p>
+                        
+                    <p class="fst-italic">   “Atau sebenarnya ini bukan berita bohong, berita yang tidak pas, tidak benar dan tidak tetap,” kata Habiburokhman, Ketua Komisi III DPR RI, 19 November 2025.</p>
+
+
+                    <p> Pada Selasa, 18 November 2025, RUU KUHAP telah resmi disahkan menjadi Undang-Undang oleh Dewan Perwakilan Rakyat Republik Indonesia (DPR RI) dalam rapat sidang paripurna. Dalam rapat pertama tanggal 18 November tersebut Ketua Komisi III DPR RI, Habiburokhman, menyebut poster dari @bijakmemantau yang beredar dan berisi kekhawatiran jika RUU KUHAP disahkan adalah hoax. Lalu kemudian, pada konferensi pers yang kedua tentang sosialisasi KUHAP, 19 November, Ketua Komisi III DPR RI, Habiburokhman, mengoreksi pernyataannya, dengan menyatakan ini sebenarnya bukan hoax, melainkan berita yang tidak pas, tidak benar dan tidak tetap. Selain itu, ia juga menuduh koalisi pemalas dan tidak menyimak pembahasan RUU KUHAP yang dilakukan di DPR.</p>
+                    
+                    <div class="pasal-card">
+                        <h5><i class="bi bi-file-text"></i> Rilis Media ini tidak hanya akan menjawab bahwa 4 isu RUU KUHAP yang dituduh sebagai <strong>hoax,</strong> namun juga menjawab narasi yang sampaikan pada konferensi pers kedua oleh pimpinan Komisi III DPR RI pada 19 November 2025</h5>
+                        <p>1. <strong>Terkait Penyadapan (Pasal 136 ayat (2) RUU KUHAP)</strong>
+                            Perlu ditekankan memang benar bahwa pengaturan penyadapan akan diatur lebih lanjut dalam UU. Namun perlu ditekankan bahwa Pasal 136 telah menyatakan bahwa untuk kepentingan penyidikan, penyidik dapat melakukan penyadapan. Tidak ada batasan jenis tindak pidana, tidak ada safeguard yang diberlakukan, selain itu tidak ada sama sekali pasal yang menjelaskan penyadapan tidak boleh dilakukan sampai dengan diundangkannya Undang-undang Penyadapan. RUU KUHAP ini justru telah melegalkan penyidik untuk melakukan penyadapan untuk semua tindak pidana. Sehingga ketakutan penyadapan akan diberlakukan tanpa batasan sama sekali adalah valid.</p>
+                         <P>2. <strong>Terkait Pemblokiran Tanpa Izin Pengadilan (Pasal 140 ayat 2)</strong>
+                            Habiburokhman menyampaikan Pasal 140 Ayat (2) RUU KUHAP bahwa semua bentuk pemblokiran rekening, data online, dan media sosial dilakukan dengan mendapatkan izin hakim. Namun perlu ditegaskan bahwa izin hakim tersebut dapat dikecualikan dan pengecualian tersebut bersifat sangat rentan untuk disalahgunakan secara subjektif. Alasan tersebut adalah potensi dialihkannya harta kekayaan; adanya tindak pidana terkait informasi dan transaksi elektronik; telah terjadi permufakatan dalam tindak pidana terorganisasi; dan/atau “situasi berdasarkan penilaian Penyidik.” Yang paling rentan disalahgunakan adalah alasan pemblokiran tanpa izin pengadilan berdasarkan <strong>“situasi berdasarkan penilaian Penyidik”. </strong></P>
+                        <p>3. <strong>Terkait Penyitaan (Pasal 44)</strong>
+                            Habiburokhman menjelaskan bahwa Pasal 44 KUHAP, semua bentuk penyitaan harus seizin ketua pengadilan negeri. Penyitaan pun dapat dilakukan oleh Penyidik tanpa izin pengadilan jika dalam kondisi mendesak terhadap benda bergerak (yang dapat secara fisik dipindahkan). Hal ini berarti benda-benda seperti handphone, kendaraan, dan lainnya dapat disita tanpa izin pengadilan dengan alasan kondisi mendesak. Masalahnya, alasan-alasan penyitaan dalam kondisi mendesak sangatlah lentur dan dapat dilakukan atas subjektifitas penyidik tanpa ada batu uji objektif, termasuk alasan <strong>“situasi berdasarkan penilaian Penyidik”</strong> sehingga rentan digunakan untuk merampas secara sewenang-wenang atau memaksa seseorang untuk menyerahkan barangnya.</p>
+                            Setelah melakukan penyitaan, penggeledahan, pemblokiran dalam kondisi mendesak, penyidik memang harus meminta persetujuan dari pengadilan negeri. Namun praktik saat ini sudah cukup banyak menunjukkan bahwa hal tersebut hanya akan berfungsi sebagai prosedur administratif persuratan, tidak benar-benar ada pemeriksaan yang substansial ketika tindakan sudah terlanjur dilakukan. Terlebih RUU KUHAP juga tidak memberikan batu uji yang objektif untuk hakim menilai keadaan mendesak. RUU KUHAP dalam hal ini malah semacam mencoba untuk membenarkan praktik-praktik mekanisme kontrol yang saat ini terbukti tidak efektif untuk mencegah penyalahgunaan dan pelanggaran HAM warga negara.
+                        <p>4. <strong>Terkait Penangkapan (Pasal 93) dan Penahanan (Pasal 99 dan Pasal 100) </strong>
+
+                            Habiburokhman mengklarifikasi soal pasal penangkapan (Pasal 93) yang menyebutkan bahwa seseorang bisa ditangkap tanpa konfirmasi tindak pidana. Yang benar, penangkapan harus dilakukan setelah penetapan tersangka. Penetapan tersangka itu mensyaratkan dua alat bukti. “Lalu, penahanan itu syaratnya (di RKUHAP) jauh lebih berat, jauh lebih obyektif dibandingkan dengan apa yang diatur di KUHAP Orde Baru”.
+
+                            Sementara menurut Habib, penahanan (Pasal 100 ayat (5)) baru bisa dilakukan apabila terdakwa mengabaikan panggilan dua kali berturut-turut tanpa alasan yang sah, memberikan informasi tidak sesuai fakta, menghambat proses pemeriksaan, berupaya melarikan diri, melakukan ulang pidana, terancam keselamatannya, hingga mempengaruhi saksi untuk berbohong.
+
+                            Koalisi mengingatkan bahwa alur izin penangkapan, penahanan dan upaya paksa lainnya sama sekali tidak berubah secara konsep dengan KUHAP 1981. Catatan yang paling besar yakni terkait dengan fakta bahwa jarang ditemukan di negara demokratis manapun, kewenangan untuk merampas kemerdekaan seseorang datang dari otoritas selain pengadilan (judicial scrutiny). Indonesia harusnya sudah mulai mengarah pada perkembangan ini khususnya untuk perubahan KUHAP yang baru dilakukan setelah berlaku 40 tahun lebih.
+
+                            Selain itu, penambahan syarat penahanan justru sangat subjektif, yaitu alasan “memberikan informasi tidak sesuai fakta” dan “menghambat proses pemeriksaan.</p>
+                        <p>5. <strong>Terkait dengan tindakan Pembelian Terselubung (Undercover Buy) dan Penyerahan di bawah Pengawasan (Control Delivery) dalam tahap penyelidikan (Pasal 16)</strong>
+                            Habiburokhman menyatakan Koalisi pemalas tidak melihat debat melalui streaming youtube soal pembahasan ini. Ia menyatakan pasal ini sudah dijelaskan dalam penjelasan bahwa pasal ini bukan untuk semua tindak pidana tapi hanya untuk narkotika dan psikotropika. Penjelasan Pasal 16 berbunyi sebagai berikut: “Ketentuan Penyelidikan dengan cara penyamaran, pembelian terselubung, dan penyerahan di bawah pengawasan merupakan teknik investigasi khusus yang diatur dalam Undang-Undang, antara lain, pada Undang-Undang mengenai narkotika dan psikotropika”.
+
+                            Koalisi menyatakan bahwa hal ini dimuat dalam penjelasan Pasal 16 yang baru muncul pada draft 18 November 2025. Namun, kami tekankan bahwa penjelasan yang dirumuskan juga masih memberikan pembatasan yang kabur dan bahkan menimbulkan inkonsistensi baru antara RUU KUHAP dan Undang-Undang tentang Narkotika. Kami tekankan berulang-ulang bahwa kewenangan ini seharusnya bukan sama sekali kewenangan dalam tahap penyelidikan, tapi tahap penyidikan. Kemudian antara Pasal 16 dan penjelasan Pasal 16 ada pertentangan antara penyebutan “kewenangan penyelidikan” dengan “teknis investigasi khusus” yang mana teknik investigasi adalah teknik penyidikan yang dilakukan setelah masuk tahap penyidikan, bukan mulai pada tahap penyelidikan. Penjelasan Pasal 16 RUU KUHAP tersebut justru bertentangan dengan UU Narkotika yang menggunakan istilah “teknik penyidikan” untuk merujuk tindakan penyamaran, pembelian terselubung, dan penyerahan di bawah pengawasan. Inkonsistensi dari kedua aturan ini dalam praktik hanya akan dimanfaatkan sebagai ruang-ruang penyalahgunaan. Jadi, penjelasan Pasal 16 yang baru disisipkan dalam draf RUU KUHAP per 18 November maupun penjelasan Habiburokhman tersebut sama sekali tidak menjawab masalah yang diangkat.</p>
+                        </div>
+
+
+                    <p>Pasal ini menjadi sorotan karena secara teknis memberikan jalan bagi aparat untuk mengakses data pribadi yang tersimpan di perangkat elektronik atau server pihak ketiga, seperti riwayat browsing, pesan, hingga lokasi pengguna.</p>
+                </section>
+
+                <hr>
+
+                <section id="pro-kontra" class="mt-5">
+                    <h2 class="section-title">Pro & Kontra: Keamanan Negara vs. Hak Privasi</h2>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="card pro-con-card pro-card">
+                                <h5><i class="bi bi-shield-check"></i> Argumen Pemerintah (Pro)</h5>
+                                <ul>
+                                    <li><strong>Alat Modern untuk Kejahatan Modern:</strong> Kejahatan saat ini banyak berbasis digital (terorisme, penipuan online, kejahatan anak). KUHP lalu tidak mengatur ini.</li>
+                                    <li><strong>Meningkatkan Efektivitas Penyidikan:</strong> Mempercepat proses pengumpulan bukti digital yang krusial untuk mengungkap kasus.</li>
+                                    <li><strong>Ada Pengawasan Ketat:</strong> Akses tidak sembarangan, harus melalui prosedur baku dan izin dari pengadilan.</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card pro-con-card kontra-card">
+                                <h5><i class="bi bi-exclamation-triangle"></i> Argumen Pengkritik (Kontra)</h5>
+                                <ul>
+                                    <li><strong>Potensi Penyalahgunaan Kewenangan:</strong> Khawatir kewenangan yang luas dapat disalahgunakan untuk mengintai aktivis, jurnalis, atau oposisi.</li>
+                                    <li><strong>Menggerus Hak Privasi:</strong> Pasal ini dianggap terlalu invasif dan dapat menciptakan "chilling effect" yang membuat orang takut berekspresi.</li>
+                                    <li><strong>Definisi "Kepentingan Penyidikan" yang Kabur:</strong> Bisa diinterpretasikan terlalu luas, membuka pintu untuk akses data tanpa alasan yang kuat.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <hr>
+
+                <section id="prosedur" class="mt-5">
+                    <h2 class="section-title">Atas jawaban diatas, kami mendesak dan menyerukan</h2>
+                    <p></p>
+                    
+                    <div class="procedure-step">
+                        <div class="step-icon">1</div>
+                        <div>
+                            <h5><strong>Presiden dan DPR RI</strong> segera melakukan percepatan agenda Reformasi Kepolisian salah satunya dengan menunda keberlakuan KUHAP Baru dan memperbaiki substansi-substansi fatal dalam KUHAP Baru.</h5>
+                            <p></p>
+                        </div>
+                    </div>
+
+                    <div class="procedure-step">
+                        <div class="step-icon">2</div>
+                        <div>
+                            <h5> <strong>Ketua Komisi III DPR RI</strong> tidak merespons kekhawatiran publik dengan stigma <strong>hoax</strong> ataupun tuduhan lainnya;</h5>
+                            <p></p>
+                        </div>
+                    </div>
+
+                    <div class="procedure-step">
+                        <div class="step-icon">3</div>
+                        <div>
+                            <h5><strong>Ketua Komisi III DPR RI</strong> tidak merespons kekhawatiran publik dengan stigma hoax ataupun tuduhan lainnya.</h5>
+                           
+                        </div>
+                    </div>
+                </section>
+
+                <hr>
+
+                <section class="mt-5">
+                    <h2 class="section-title">Implikasi bagi Anda</h2>
+                    <div class="alert alert-warning" role="alert">
+                        <i class="bi bi-info-circle-fill"></i> <strong>Perlu Diketahui:</strong> KUHP baru ini berlaku efektif paling lambat 3 tahun sejak diundangkan (sekitar tahun 2026). Ini memberikan waktu bagi sosialisasi dan penyesuaian.
+                    </div>
+                    <p>Bagi masyarakat umum, penting untuk:</p>
+                    <ul>
+                        <li>Mengetahui hak-hak privasi Anda dan kapan data dapat diakses secara sah.</li>
+                        <li>Lebih berhati-hati dalam berbagi data pribadi di platform digital.</li>
+                        <li>Menggunakan fitur keamanan seperti enkripsi dan two-factor authentication.</li>
+                    </ul>
+                </section>
+                
+            </div>
+
+            <!-- Sidebar -->
+            <aside class="col-lg-4">
+                <div class="card mb-4">
+                    <div class="card-header bg-dark text-white fw-bold">
+                        <i class="bi bi-newspaper"></i> Berita Terkait
+                    </div>
+                    <div class="list-group list-group-flush">
+                        <a href="#" class="list-group-item list-group-item-action">
+                            Usut tuntas kematian warga Wamena dan adili pelaku di peradilan umum
+                        </a>
+                        <a href="#" class="list-group-item list-group-item-action">
+                            Ancaman nyata terhadap HAM, segera batalkan RKUHAP yang disahkan DPR
+                        </a>
+                        <a href="#" class="list-group-item list-group-item-action">
+                            Bandingkan: Aturan Data Pribadi di Indonesia vs Negara Lain
+                        </a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header bg-secondary text-white fw-bold">
+                        <i class="bi bi-person-circle"></i>
+                    </div>
+                    <div class="card-body blockquote-custom">
+                        <blockquote class="blockquote mb-0">
+                            <img src="praktekk1.jpeg" alt="" height="500">
+                            <p></p>
+                            <footer class="blockquote-footer mt-2"></footer>
+                        </blockquote>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>Hukum Digital</h5>
+                    <p>Portal informasi yang menyajikan analisis mendalam mengenai dampak hukum terhadap kehidupan digital di Indonesia.</p>
+                </div>
+                <div class="col-md-3">
+                    <h5>Link Cepat</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Tentang Kami</a></li>
+                        <li><a href="#">Kebijakan Privasi</a></li>
+                        <li><a href="#">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5>Ikuti Kami</h5>
+                    <a href="#" class="text-white me-3"><i class="bi bi-twitter fs-5"></i></a>
+                    <a href="#" class="text-white me-3"><i class="bi bi-linkedin fs-5"></i></a>
+                    <a href="#" class="text-white"><i class="bi bi-envelope fs-5"></i></a>
+                </div>
+            </div>
+            <hr class="mt-4" style="border-color: #495057;">
+            <div class="text-center">
+                <p>&copy; 2023 Hukum Digital. Semua Hak Dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
